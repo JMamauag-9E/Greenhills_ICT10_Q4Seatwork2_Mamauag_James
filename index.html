@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>My classmates</title>
+</head>
+<body>
+
+    <h1>Grade 10 Classmates</h1>
+        <p>Add or view your classmates.</p>
+
+        <!-- Adding new classmates by inputting their name, section, and favorite subjects -->
+        <input type="text" id="input1" placeholder="Enter name">
+        <input type="text" id="input2" placeholder="Enter section">
+        <input type="text" id="input3" placeholder="Enter favorite subject">
+        <br>
+
+        <!-- Adding classmates button -->
+        <button class="btn add-btn" py-click="displaying_output">Add Classmate</button>
+
+        <!-- List of classmates button -->
+        <button class="btn show-btn" py-click="displaying_output">Show List</button>
+
+        <!-- output -->
+        <div id="output"></div>
+
+    <py-script src="main.py"></py-script>
+</body>
+</html>
